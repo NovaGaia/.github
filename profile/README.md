@@ -1,21 +1,17 @@
 ![An illustration showing the NovaGaïa logo over a beautiful forest.](https://github.com/NovaGaia/.github/blob/main/profile/cover.png)
 
-## Welcome at [NovaGaïa](https://novagaia.fr/) 👋
-
-**NovaGaïa** is an agency that creates high-performance, optimized and eco-responsible websites. We are also a consultant in eco-design of websites 🌱
-
-Our sites are mainly designed in :
-
-- [Astro](https://astro.build/) with [TinaCMS](https://tina.io/)
-- [GatsbyJS](https://www.gatsbyjs.com/) with [Strapi](https://strapi.io/), [DatoCMS](https://www.datocms.com)... ;
-- [WordPress](https://wordpress.org/) and [WooCommerce](https://woocommerce.com).
-
-Our eco-designed sites follow the [GreenIT®](https://www.greenit.fr) standards.
-
-[For CNUMR, the GreenIT® team](https://github.com/cnumr), we're developing the ecoindex plugin for Google's Lighthouse [lighthouse-plugin-ecoindex](https://github.com/cnumr/lighthouse-plugin-ecoindex), which can be used in command line mode, as well as the desktop application and GUI for this tool [EcoindexApp](https://github.com/cnumr/EcoindexApp).
-
----
-
-Visit our repositories or our [website](https://novagaia.fr/) with its [latest references](https://novagaia.fr/references/) 🚀.
-
-You can also reach us at [contact@novagaia.fr](mailto:contact@novagaia.fr)
+# NovaGaïa
+**Consulting in digital eco-design, accessibility (RGAA) and sustainable AI.**
+NovaGaïa helps organisations build digital services that are lighter, more accessible and more responsible, from strategy to code.
+## What we do
+- 🌱 **Digital eco-design**: audits, guidelines and training based on GreenIT standards
+- ♿ **Accessibility (RGAA)**: diagnostics, audits and developer tooling
+- 🤖 **Sustainable AI**: helping teams decide when AI is worth it, and how to use it frugally
+## Open-source contributions
+We contribute to the [GreenIT collective (CNUMR)](https://github.com/cnumr) ecosystem:
+- [**Web Ecodesign Best Practices (RWEB)**](https://github.com/cnumr/best-practices): the French reference of 115 web eco-design best practices
+- [**WordPress Ecodesign Best Practices**](https://github.com/cnumr/best-practices-wordpress): eco-design guidelines dedicated to WordPress ([ref.greenit.fr/wp](https://ref.greenit.fr/wp/))
+- [**lighthouse-plugin-ecoindex**](https://github.com/cnumr/lighthouse-plugin-ecoindex): brings Ecoindex measurements into Lighthouse and Lighthouse CI
+- [**EcoindexApp**](https://github.com/cnumr/EcoindexApp): desktop app (macOS, Windows, Linux) to measure a website's environmental footprint with Ecoindex and Lighthouse
+## Get in touch
+🌐 [novagaia.fr](https://novagaia.fr) · ✉️ contact@novagaia.fr
